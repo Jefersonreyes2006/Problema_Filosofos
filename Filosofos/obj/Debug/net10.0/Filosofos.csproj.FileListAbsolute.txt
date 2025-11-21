@@ -1,0 +1,14 @@
+C:\Users\jefer\source\repos\Filosofos\Filosofos\bin\Debug\net10.0\Filosofos.exe
+C:\Users\jefer\source\repos\Filosofos\Filosofos\bin\Debug\net10.0\Filosofos.deps.json
+C:\Users\jefer\source\repos\Filosofos\Filosofos\bin\Debug\net10.0\Filosofos.runtimeconfig.json
+C:\Users\jefer\source\repos\Filosofos\Filosofos\bin\Debug\net10.0\Filosofos.dll
+C:\Users\jefer\source\repos\Filosofos\Filosofos\bin\Debug\net10.0\Filosofos.pdb
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\Filosofos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\Filosofos.AssemblyInfoInputs.cache
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\Filosofos.AssemblyInfo.cs
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\Filosofos.csproj.CoreCompileInputs.cache
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\Filosofos.dll
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\refint\Filosofos.dll
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\Filosofos.pdb
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\Filosofos.genruntimeconfig.cache
+C:\Users\jefer\source\repos\Filosofos\Filosofos\obj\Debug\net10.0\ref\Filosofos.dll
